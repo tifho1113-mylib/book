@@ -151,5 +151,14 @@
   "size": 1715,
   "rev": "d1",
   "file": "b17.txt"
+ },
+ {
+  "id": "demo:b18.pdf",
+  "path": "/經典/掃描示範.pdf",
+  "name": "掃描示範.pdf",
+  "folder": "經典",
+  "size": 0,
+  "rev": "d1",
+  "file": "b18.pdf"
  }
 ]
